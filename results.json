@@ -1,0 +1,293 @@
+{
+  "steps": [
+    {
+      "step": "n8n_ready",
+      "seconds": 0.0
+    },
+    {
+      "step": "rest_ready",
+      "status": 200
+    },
+    {
+      "step": "owner_setup",
+      "status": 400
+    },
+    {
+      "step": "login",
+      "status": 200
+    },
+    {
+      "step": "credential_created",
+      "status": 200,
+      "cred_id": "aBj4GmANUjfyTqKR"
+    },
+    {
+      "step": "deactivated_prior",
+      "count": 15
+    },
+    {
+      "step": "import_main-v1-nodedupe.json",
+      "status": 200,
+      "id": "zkFO8R1nhf8FGMhG"
+    },
+    {
+      "step": "activate_main-v1-nodedupe.json",
+      "status": 200,
+      "versionId": "f3cdfe30-1a0c-4a15-832e-a7c673ee140b"
+    },
+    {
+      "step": "main_run_1",
+      "status": 200,
+      "latency_s": 10.44
+    },
+    {
+      "step": "main_run_2",
+      "status": 200,
+      "latency_s": 3.04
+    },
+    {
+      "step": "main_run_3",
+      "status": 200,
+      "latency_s": 6.4
+    },
+    {
+      "step": "malformed_missing_field",
+      "status": 400,
+      "latency_s": 0.15
+    },
+    {
+      "step": "malformed_invalid_json",
+      "status": 422,
+      "latency_s": 0.02
+    },
+    {
+      "step": "duplicate_before_guard",
+      "executions_delta": 2,
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    {
+      "step": "import_main-v2-dedupe.json",
+      "status": 200,
+      "id": "RuDZ6InGWOC8gcb5"
+    },
+    {
+      "step": "activate_main-v2-dedupe.json",
+      "status": 200,
+      "versionId": "a7e3dc33-c901-4244-83d0-e8ee28648435"
+    },
+    {
+      "step": "duplicate_after_guard",
+      "executions_delta": 2,
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    {
+      "step": "import_failure-429.json",
+      "status": 200,
+      "id": "ap5mr43K3HFxZ3Pa"
+    },
+    {
+      "step": "activate_failure-429.json",
+      "status": 200,
+      "versionId": "50ff6419-fb24-464d-b1ea-65296e9ef7ec"
+    },
+    {
+      "step": "failure_429",
+      "status": 502,
+      "latency_s": 2.33,
+      "executions_delta": 1
+    },
+    {
+      "step": "import_failure-slow.json",
+      "status": 200,
+      "id": "8kBDurXKqDBvsc8f"
+    },
+    {
+      "step": "activate_failure-slow.json",
+      "status": 200,
+      "versionId": "a6b9ed49-0b4e-4473-b5b6-fa71d40240d0"
+    },
+    {
+      "step": "failure_slow",
+      "caller_status": null,
+      "caller_latency": 3.0,
+      "execution_status": "success"
+    },
+    {
+      "step": "import_iterator.json",
+      "status": 200,
+      "id": "Qf6zBeoRKAQqFluE"
+    },
+    {
+      "step": "activate_iterator.json",
+      "status": 200,
+      "versionId": "26f09c00-b3bd-4bbf-b1f9-635478452f93"
+    },
+    {
+      "step": "iterator_120",
+      "status": 200,
+      "latency_s": 0.35,
+      "executions_delta": 1
+    },
+    {
+      "step": "template_exported",
+      "path": "/home/hatch/workspace/goals/x/hidden_files/affiliate-make-vs-n8n/n8n-agent-webhook-summarizer.template.json"
+    }
+  ],
+  "main_runs": [
+    {
+      "run": 1,
+      "status": 200,
+      "latency_s": 10.44,
+      "response": {
+        "summary": "Deploy pipeline failures due to silent cache invalidation job issues caused engineering delays and customer impact.",
+        "sentiment": "negative",
+        "next_action": "Schedule postmortem meeting to analyze root cause of cache invalidation failures.",
+        "dedupe_key": "ea48515677bb6486",
+        "duplicate": false
+      }
+    },
+    {
+      "run": 2,
+      "status": 200,
+      "latency_s": 3.04,
+      "response": {
+        "summary": "The new onboarding flow increased activation from 31% to 44% and reduced support tickets by half.",
+        "sentiment": "positive",
+        "next_action": "Prepare rollout plan for implementing the new onboarding flow on the mobile app.",
+        "dedupe_key": "c98ddda2cba91fca",
+        "duplicate": false
+      }
+    },
+    {
+      "run": 3,
+      "status": 200,
+      "latency_s": 6.4,
+      "response": {
+        "summary": "The vendor increased prices and API rate limits are disrupting nightly sync jobs, requiring a decision on alternatives by month end.",
+        "sentiment": "negative",
+        "next_action": "Evaluate the two vendor alternatives and present a recommendation by end of month.",
+        "dedupe_key": "cd8c5894add76c4f",
+        "duplicate": false
+      }
+    }
+  ],
+  "malformed_missing_field": {
+    "status": 400,
+    "latency_s": 0.15,
+    "response": {
+      "error": "missing_or_empty_text",
+      "detail": "POST JSON with a non-empty string field \"text\"."
+    }
+  },
+  "malformed_invalid_json": {
+    "status": 422,
+    "latency_s": 0.02,
+    "response": {
+      "code": 422,
+      "message": "Failed to parse request body",
+      "hint": "Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+    }
+  },
+  "duplicate_before_guard": {
+    "statuses": [
+      200,
+      200
+    ],
+    "latencies_s": [
+      13.53,
+      3.59
+    ],
+    "executions_before": 4,
+    "executions_after": 6,
+    "responses": [
+      {
+        "summary": "A billing webhook error caused duplicate charges to a customer, which has been refunded, but the root cause remains unresolved.",
+        "sentiment": "negative",
+        "next_action": "Investigate the webhook system to identify and fix the root cause of the duplicate delivery.",
+        "dedupe_key": "090c4bf9b8d5d75c",
+        "duplicate": false
+      },
+      {
+        "summary": "A billing webhook error caused duplicate charges to a customer, with a refund issued but the root cause still under investigation.",
+        "sentiment": "negative",
+        "next_action": "Investigate the webhook system to identify why it fired twice and implement a fix to prevent future duplicate deliveries.",
+        "dedupe_key": "090c4bf9b8d5d75c",
+        "duplicate": false
+      }
+    ]
+  },
+  "duplicate_after_guard": {
+    "statuses": [
+      200,
+      200
+    ],
+    "latencies_s": [
+      35.96,
+      0.15
+    ],
+    "executions_before": 0,
+    "executions_after": 2,
+    "responses": [
+      {
+        "summary": "A billing webhook error caused duplicate charges to a customer, with a refund issued but the root cause still under investigation.",
+        "sentiment": "negative",
+        "next_action": "Investigate the webhook system to identify why it fired twice and implement a fix to prevent future duplicate deliveries.",
+        "dedupe_key": "090c4bf9b8d5d75c",
+        "duplicate": false
+      },
+      {
+        "summary": "A billing webhook error caused duplicate charges to a customer, with a refund issued but the root cause still under investigation.",
+        "sentiment": "negative",
+        "next_action": "Investigate the webhook system to identify why it fired twice and implement a fix to prevent future duplicate deliveries.",
+        "dedupe_key": "090c4bf9b8d5d75c",
+        "duplicate": true
+      }
+    ]
+  },
+  "failure_429": {
+    "status": 502,
+    "latency_s": 2.33,
+    "response": {
+      "error": "upstream_error",
+      "detail": "Downstream failed after retries; safe to retry.",
+      "status": 429
+    },
+    "executions_delta": 1,
+    "last_execution_status": "success"
+  },
+  "failure_slow": {
+    "caller_view": {
+      "status": null,
+      "latency_s": 3.0,
+      "response": {
+        "error": "TimeoutError: timed out"
+      }
+    },
+    "executions_delta": 1,
+    "last_execution_status": "success",
+    "last_execution_finished": null
+  },
+  "iterator_120": {
+    "status": 200,
+    "latency_s": 0.35,
+    "response": {
+      "done": true
+    },
+    "executions_delta": 1,
+    "last_execution_status": "success"
+  },
+  "template_exported": "/home/hatch/workspace/goals/x/hidden_files/affiliate-make-vs-n8n/n8n-agent-webhook-summarizer.template.json",
+  "execution_counts": {
+    "v1": 6,
+    "v2": 2,
+    "429": 1,
+    "slow": 1,
+    "iterator": 1
+  }
+}
